@@ -1,1 +1,2 @@
 1-qator
+2-qator qolda
